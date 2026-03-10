@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Saved Models and Weights
+*.h5
+*.hdf5
+*.keras
+*.ckpt
+*.weights
+*.pkl
+
+# Logs
+logs/
+*.log
+
+# Streamlit config (if you add any specific local configs)
+.streamlit/
+app.py
+
+# Ignore dataset files if you don't want them in git (optional, un-comment if needed)
+# english-corpus.txt
+# urdu-corpus.txt
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
